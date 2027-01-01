@@ -2,6 +2,8 @@
 
 # LAF: VFM-Agnostic Zero-Shot Feature Upsampling via Cross-Scale Local Affine Filtering
 
+</div>
+
 > **Note:** The complete source code and pretrained weights will be released once the paper is accepted.
 
 ---
@@ -63,7 +65,7 @@ Trained once on **DINOv3-B** and evaluated zero-shot across unseen backbones wit
 
 ### 3. Open-Vocabulary Segmentation & Video Object Segmentation
 
-| Method | V.A. | ProxyCLIP VOC Mean mIoU (%) ↑ | ProxyCLIP DINOv3-7B ↑ | DAVIS 2017 Mean $\mathcal{J}\&\mathcal{F}$ (%) ↑ | DAVIS 2017 DINOv3-7B ↑ |
+| Method | V.A. | ProxyCLIP VOC Mean mIoU (%) ↑ | ProxyCLIP DINOv3-7B ↑ | DAVIS 2017 Mean | DAVIS 2017 DINOv3-7B ↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Bilinear | ✓ | 58.06 | 61.88 | 67.16 | 69.50 |
 | AnyUp | ✓ | 58.66 | 62.88 | 68.13 | 69.03 |
@@ -71,9 +73,6 @@ Trained once on **DINOv3-B** and evaluated zero-shot across unseen backbones wit
 | AnchorUp | ✓ | **60.44** | 63.61 | 71.83 | 72.27 |
 | NAF | ✓ | 59.10 | 63.06 | 70.53 | 71.39 |
 | **LAF (ours)** | **✓** | 60.23 | **63.83** | **72.37** | **73.25** |
-
----
-
 
 ---
 
